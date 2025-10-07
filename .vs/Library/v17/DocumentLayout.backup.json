@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\library.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:library.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\returnrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\returnrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\creatememberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\creatememberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\borrowrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\borrowrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\library.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:library.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|c:\\users\\dell\\source\\repos\\libraryproj\\library\\migrations\\20251005075157_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38852E86-A1D4-472E-847A-CCBCCD918708}|Library.csproj|solutionrelative:migrations\\20251005075157_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReturnRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\ReturnRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\ReturnRequestDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\ReturnRequestDto.cs",
+              "RelativeToolTip": "Models\\ReturnRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:24:45.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T06:38:21.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:50:36.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MembersController.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "Controllers\\MembersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:43:39.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:40:09.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Library.csproj",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Library.csproj",
+              "RelativeDocumentMoniker": "Library.csproj",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Library.csproj",
+              "RelativeToolTip": "Library.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T07:04:46.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "Models\\Member.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\Member.cs",
+              "RelativeToolTip": "Models\\Member.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:05:29.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BorrowController.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Controllers\\BorrowController.cs",
+              "RelativeToolTip": "Controllers\\BorrowController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:44:14.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "Models\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\LibraryContext.cs",
+              "RelativeToolTip": "Models\\LibraryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:10:44.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateMemberDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\CreateMemberDto.cs",
+              "RelativeDocumentMoniker": "Models\\CreateMemberDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\CreateMemberDto.cs",
+              "RelativeToolTip": "Models\\CreateMemberDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:24:07.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\CreateBookDto.cs",
+              "RelativeDocumentMoniker": "Models\\CreateBookDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\CreateBookDto.cs",
+              "RelativeToolTip": "Models\\CreateBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:23:52.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BorrowRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\BorrowRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\BorrowRequestDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\BorrowRequestDto.cs",
+              "RelativeToolTip": "Models\\BorrowRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:24:24.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "Models\\BorrowRecord.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\BorrowRecord.cs",
+              "RelativeToolTip": "Models\\BorrowRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:05:42.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:05:14.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Library",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Library.csproj",
+              "RelativeDocumentMoniker": "Library.csproj",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Library.csproj",
+              "RelativeToolTip": "Library.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T08:38:07.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251005075157_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Migrations\\20251005075157_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251005075157_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Migrations\\20251005075157_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251005075157_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:51:57.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LibraryProj\\Library\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:38:18.183Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
